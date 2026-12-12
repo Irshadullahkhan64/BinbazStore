@@ -64,7 +64,7 @@ Follow these steps to run the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone GITHUB_REPOSITORY_LINK
+git clone https://github.com/Irshadullahkhan64/BinbazStore.git
 ```
 
 ### 2. Open the Project Folder
